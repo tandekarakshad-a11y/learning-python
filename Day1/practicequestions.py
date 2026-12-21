@@ -7,7 +7,7 @@ print("sum =", first + second)
 # WAP to input side of a square and print its area
 
 side = float(input("Enter square side : "))
-print("area = ", side ** 2)  
+print("area = ", side ** 2)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
 
 #WAP to input 2 floating point numbers and print their average
 
