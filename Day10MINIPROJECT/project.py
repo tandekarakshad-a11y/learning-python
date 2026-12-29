@@ -1,31 +1,31 @@
-# import random
+import random
 
-# randNum = random.randint(1, 6)
-# print(randNum) 
+randNum = random.randint(1, 6)
+print(randNum) 
 
-# #mini project
+#mini project
 
-# #Guess the number between 1 to 100 
+#Guess the number between 1 to 100 
 
-# import random
+import random
 
-# target = random.randint (1, 100)
+target = random.randint (1, 100)
 
-# while True:
-#     userChoice = int(input("Guess the target or Quit(Q) : "))
-#     if(userChoice == "Q"):
-#         break
+while True:
+    userChoice = int(input("Guess the target or Quit(Q) : "))
+    if(userChoice == "Q"):
+        break
 
-#     userChoice = int(userChoice)
-#     if(userChoice == target):
-#         print("Success : Correct Guess!!")
-#         break
-#     elif(userChoice < target):
-#         print("your number was too small. Take a bigger guess ....")
-#     else:
-#         print("your number was too big. Take a smaller guess ....")
+    userChoice = int(userChoice)
+    if(userChoice == target):
+        print("Success : Correct Guess!!")
+        break
+    elif(userChoice < target):
+        print("your number was too small. Take a bigger guess ....")
+    else:
+        print("your number was too big. Take a smaller guess ....")
 
-# print("-----GAME OVER-----")  
+print("-----GAME OVER-----")  
  
 
 import random
